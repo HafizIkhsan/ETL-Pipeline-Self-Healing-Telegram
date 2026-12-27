@@ -102,7 +102,7 @@ Cuplikan kode
 ``` Bash 
 0 * * * * cd /path/ke/etl-pipeline-selfhealing-telegram/scripts && ../.venv/bin/python main.py >> ../logs/cron.log 2>&1
 ```
-Bukti Simulasi Self-Healing & Alerting
+# Bukti Simulasi Self-Healing & Alerting
 ![Telegram Alert Screenshot](docs/telegram-alert-demo.png)
 
 ## Catatan Keamanan
